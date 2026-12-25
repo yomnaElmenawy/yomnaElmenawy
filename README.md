@@ -30,10 +30,10 @@ An AI-powered student success and career planner. I own the **goal planner servi
 | Project | What it does | Built with |
 |---|---|---|
 | **[AIU Global Hub](https://github.com/yomnaElmenawy/WEB-Project)** | Helps students find international internships and exchange programs, with role-based access and signed-token auth | Node.js, Express, SQLite |
-| **[RecipeVault](https://github.com/yomnaElmenawy/Advanced-Database-Project)** | Recipe manager with a REST API, search and filtering, fully Dockerized behind Nginx | Node.js, MongoDB, Docker |
+| **[RecipeVault](https://github.com/yomnaElmenawy/Advanced-Database-Project)** | Recipe manager with a REST API, search and filtering, fully Dockerized behind Nginx, built in a team of three | Node.js, MongoDB, Docker |
 | **[Smart Cairo Transport](https://github.com/yomnaElmenawy/AlgoritmProject)** | Route planning, ambulance routing and transit scheduling for Greater Cairo, built in a team of six | Python, Dijkstra, A\*, DP |
 | **[Data Mining Dashboard](https://github.com/yomnaElmenawy/Data-mining-project)** | Upload a messy CSV and get cleaning, PCA, clustering and classification with no code | Python, scikit-learn, Gradio |
-| **[Field Training DB](https://github.com/yomnaElmenawy/DataBase-Project)** | Manages student internships, with analytical queries, role-based views and stored procedures | MySQL |
+| **[Field Training DB](https://github.com/yomnaElmenawy/DataBase-Project)** | Manages student internships, with analytical queries, role-based views and stored procedures, built in a team of five | MySQL |
 | **[Processes, Linker and Loader](https://github.com/yomnaElmenawy/CSE-233-Operating-System-Assignment2)** | `fork()`, process control, and how linking and loading work on Linux | C, GCC, Make |
 
 ## Tech I work with
